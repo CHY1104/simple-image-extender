@@ -213,7 +213,7 @@ covered in the Troubleshooting section.
 
 ---
 
-*simple-image-extender · Updated 2026-12-09 · Shared under the MIT License*
+*simple-image-extender · Updated 2026-12-10 · Shared under the MIT License*
 
 
-*Last updated: 2026-12-09*
+*Last updated: 2026-12-10*
