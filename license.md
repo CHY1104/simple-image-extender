@@ -213,4 +213,4 @@ covered in the Troubleshooting section.
 
 ---
 
-*simple-image-extender · Updated 2026-12-19 · Shared under the MIT License*
+*simple-image-extender · Updated 2026-12-20 · Shared under the MIT License*
